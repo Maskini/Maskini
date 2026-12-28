@@ -1,7 +1,5 @@
 # Hi, I'm Adam 👋
 
-**Software Engineer at Sysparency** · **Business Informatics at JKU Linz** · Austria
-
 I like figuring out how systems work, finding what can be improved, and building practical, testable solutions. I explore how AI, data and automation can make engineering work easier and more reliable.
 
 [LinkedIn](https://www.linkedin.com/in/adam-maskini)
@@ -17,9 +15,9 @@ I like figuring out how systems work, finding what can be improved, and building
 
 ## 🛠️ Technical focus
 
-- **Engineering:** Software & data engineering, SAP and ABAP
-- **AI:** Applied AI, automation
-- **Quality:** Requirements engineering, software testing and quality
+- **Engineering:** Software & Data Engineering, SAP and ABAP
+- **AI:** Applied AI, Automation
+- **Quality:** Requirements Engineering, Software Testing and Quality
 
 ## 🎓 Certifications
 

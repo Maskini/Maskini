@@ -10,21 +10,10 @@ I like figuring out how systems work, finding what can be improved, and building
 
 ## Selected projects
 
-### 🧭 [ForJu Compass](https://github.com/Maskini/forju-compass)
-- AI knowledge assistant for a research-focused nonprofit.
-- [Live demo](https://forju-compass-at.onrender.com/demo)
-
-### 🌡️ [Smart Cooling Digital Twin](https://github.com/Maskini/model-based-smart-cooling-digital-twin)
-- Thermal simulation, control logic and IoT integration.
-- [Live demo](https://maskini.github.io/model-based-smart-cooling-digital-twin/)
-
-### 🧩 [WIN Space](https://github.com/Maskini/win-space)
-- Interactive quizzes and event activities.
-- [Demo](https://maskini.github.io/win-space/)
-
-### 📋 [APZ](https://github.com/Maskini/apz)
-- Collaborative task planning and time tracking.
-- [Project](https://maskini.github.io/apz/)
+- 🧭 **[ForJu Compass](https://github.com/Maskini/forju-compass)** — AI knowledge assistant for a research-focused nonprofit.
+- 🌡️ **[Smart Cooling Digital Twin](https://github.com/Maskini/model-based-smart-cooling-digital-twin)** — Thermal simulation, control logic and IoT integration.
+- 🧩 **[WIN Space](https://github.com/Maskini/win-space)** — Interactive quizzes and event activities.
+- 📋 **[APZ](https://github.com/Maskini/apz)** — Collaborative task planning and time tracking.
 
 ## 🛠️ Technical focus
 

@@ -10,10 +10,21 @@ I like figuring out how systems work, finding what can be improved, and building
 
 ## Selected projects
 
-| | |
-| --- | --- |
-| 🧭 **[ForJu Compass](https://github.com/Maskini/forju-compass)**<br>AI knowledge assistant for a research-focused nonprofit.<br><br>[Repository](https://github.com/Maskini/forju-compass) · [Live demo](https://forju-compass-at.onrender.com/demo) | 🌡️ **[Smart Cooling Digital Twin](https://github.com/Maskini/model-based-smart-cooling-digital-twin)**<br>Thermal simulation, control logic and IoT integration.<br><br>[Repository](https://github.com/Maskini/model-based-smart-cooling-digital-twin) · [Live demo](https://maskini.github.io/model-based-smart-cooling-digital-twin/) |
-| 🧩 **[WIN Space](https://github.com/Maskini/win-space)**<br>Interactive quizzes and event activities.<br><br>[Repository](https://github.com/Maskini/win-space) · [Demo](https://maskini.github.io/win-space/) | 📋 **[APZ](https://github.com/Maskini/apz)**<br>Collaborative task planning and time tracking.<br><br>[Repository](https://github.com/Maskini/apz) · [Project](https://maskini.github.io/apz/) |
+### 🧭 [ForJu Compass](https://github.com/Maskini/forju-compass)
+- AI knowledge assistant for a research-focused nonprofit.
+- [Live demo](https://forju-compass-at.onrender.com/demo)
+
+### 🌡️ [Smart Cooling Digital Twin](https://github.com/Maskini/model-based-smart-cooling-digital-twin)
+- Thermal simulation, control logic and IoT integration.
+- [Live demo](https://maskini.github.io/model-based-smart-cooling-digital-twin/)
+
+### 🧩 [WIN Space](https://github.com/Maskini/win-space)
+- Interactive quizzes and event activities.
+- [Demo](https://maskini.github.io/win-space/)
+
+### 📋 [APZ](https://github.com/Maskini/apz)
+- Collaborative task planning and time tracking.
+- [Project](https://maskini.github.io/apz/)
 
 ## 🛠️ Technical focus
 

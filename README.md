@@ -8,6 +8,7 @@ I like figuring out how systems work, finding what can be improved, and building
 
 ## Selected projects
 
+- 🐺 **[PatchProof](https://github.com/Maskini/patchproof)** - GitHub issue triage and duplicate pull request checks.
 - 🧭 **[ForJu Compass](https://github.com/Maskini/forju-compass)** - AI knowledge assistant for a research-focused nonprofit.
 - 🌡️ **[Smart Cooling Digital Twin](https://github.com/Maskini/model-based-smart-cooling-digital-twin)** - Thermal simulation, control logic and IoT integration.
 - 🧩 **[WIN Space](https://github.com/Maskini/win-space)** - Interactive quizzes and event activities.
